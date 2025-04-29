@@ -1,0 +1,1 @@
+The player will try answer the question correctly and once they have completed the quiz, their score will be shown.
