@@ -1,1 +1,0 @@
-There will be a total of 5 questions and the player will try answer the question correctly and once they have completed the quiz, their score will be shown.
